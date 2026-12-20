@@ -1,0 +1,696 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Sumit Sinha — Engineer &amp; Builder</title>
+  <meta name="description" content="Portfolio of Sumit Sinha — Engineer &amp; Builder based in India. Crafting full-stack software, agentic AI workflows, IoT hardware, and visual design." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+  <!-- Sticky Navigation -->
+  <header class="navbar">
+    <div class="nav-inner">
+      <div class="nav-left">
+        <a class="nav-brand" href="index.html">Sumit Sinha</a>
+        <nav class="nav-links" aria-label="Primary navigation">
+          <a class="nav-link" href="index.html#skills">Skills</a>
+          <a class="nav-link" href="work.html">Works</a>
+          <a class="nav-link" href="index.html#achievements">Achievements</a>
+          <a class="nav-link" href="index.html#events">Event Operations</a>
+        </nav>
+      </div>
+
+      <div class="nav-right">
+        <a class="nav-link" href="about.html">About</a>
+        <a class="btn-pill" href="contact.html">Get in touch</a>
+      </div>
+
+      <button type="button" class="nav-toggle" aria-label="Toggle navigation menu" aria-expanded="false">
+        <span class="nav-toggle-line" aria-hidden="true"></span>
+        <span class="nav-toggle-line" aria-hidden="true"></span>
+      </button>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero Section -->
+    <section class="hero container" aria-label="Introduction">
+      <div class="hero-headline-wrap" data-reveal>
+        <p class="eyebrow hero-eyebrow">
+          <span class="eyebrow-dot" aria-hidden="true"></span>
+          Portfolio · 2026
+        </p>
+        <h1 class="hero-title">
+          Engineer &amp; Builder based in <em>India.</em> Crafting full-stack software, agentic AI workflows, IoT hardware, and visual design.
+        </h1>
+      </div>
+
+      <div class="hero-bottom">
+        <div class="meta-grid" data-reveal data-reveal-delay="80">
+          <div class="meta-item">
+            <span class="meta-label">Based</span>
+            <span class="meta-value">Kalyani, West Bengal, India</span>
+          </div>
+          <div class="meta-item">
+            <span class="meta-label">Focus</span>
+            <span class="meta-value">Agentic AI, Machine Learning, IoT &amp; Design</span>
+          </div>
+          <div class="meta-item">
+            <span class="meta-label">Core Stack</span>
+            <span class="meta-value">Python, C, Adobe Photoshop, Figma</span>
+          </div>
+          <div class="meta-item">
+            <span class="meta-label">Open For</span>
+            <span class="meta-value">
+              <span class="status-dot" aria-hidden="true"></span>
+              Internships, Collaborations &amp; Ambassadorships
+            </span>
+          </div>
+        </div>
+
+        <figure class="hero-portrait" data-reveal data-reveal-delay="140">
+          <img
+            src="assets/portrait.jpg"
+            alt="Portrait of Sumit Sinha"
+            data-fallback
+            data-fallback-label="Sumit Sinha"
+            data-fallback-monogram="SS"
+          />
+        </figure>
+      </div>
+    </section>
+
+    <!-- Selected Works Preview -->
+    <section class="section section-bordered" id="selected-works" aria-labelledby="selected-works-heading">
+      <div class="container">
+        <div class="section-header" data-reveal>
+          <div>
+            <p class="eyebrow">
+              <span class="eyebrow-dot" aria-hidden="true"></span>
+              Selected Works
+            </p>
+            <h2 class="section-heading" id="selected-works-heading">
+              Featured <em>builds.</em>
+            </h2>
+          </div>
+          <p class="section-subcopy">
+            A curated preview spanning AI-powered platforms, agentic workflows, drone photogrammetry, and autonomous robotics. Click any project to inspect architecture and stack details.
+          </p>
+        </div>
+
+        <div class="works-grid">
+          <!-- 1. HeimDall -->
+          <article
+            class="project-card"
+            data-project-id="heimdall"
+            data-category="AI/ML"
+            data-reveal
+            tabindex="0"
+            role="button"
+            aria-label="Open project details for HeimDall"
+          >
+            <div class="project-media">
+              <span class="project-media-badge">AI/ML</span>
+              <img
+                src="assets/projects/heimdall.jpg"
+                alt="HeimDall — AI contract intelligence platform"
+                loading="lazy"
+                data-fallback
+                data-fallback-label="HeimDall"
+                data-fallback-monogram="HD"
+              />
+              <span class="project-media-cta" aria-hidden="true">View details &#8594;</span>
+            </div>
+            <div class="project-meta-row">
+              <span class="project-category">AI/ML</span>
+              <span class="project-year">2026</span>
+            </div>
+            <h3 class="project-title">HeimDall</h3>
+            <p class="project-summary">
+              Unified company management &amp; AI contract intelligence platform with 4 server-enforced role-based dashboards. Extracts obligations and deadlines via Gemini API to automate task creation.
+            </p>
+            <div class="project-tags">
+              <span class="tag-pill">Next.js 15</span>
+              <span class="tag-pill">Prisma 6</span>
+              <span class="tag-pill">Gemini API</span>
+              <span class="tag-pill">Neon PostgreSQL</span>
+            </div>
+          </article>
+
+          <!-- 2. AgroSmart AI -->
+          <article
+            class="project-card"
+            data-project-id="agrosmart-ai"
+            data-category="Agentic AI"
+            data-reveal
+            data-reveal-delay="80"
+            tabindex="0"
+            role="button"
+            aria-label="Open project details for AgroSmart AI"
+          >
+            <div class="project-media">
+              <span class="project-media-badge">Agentic AI</span>
+              <img
+                src="assets/projects/agrosmart-ai.jpg"
+                alt="AgroSmart AI — stateful irrigation optimizer"
+                loading="lazy"
+                data-fallback
+                data-fallback-label="AgroSmart AI"
+                data-fallback-monogram="AS"
+              />
+              <span class="project-media-cta" aria-hidden="true">View details &#8594;</span>
+            </div>
+            <div class="project-meta-row">
+              <span class="project-category">Agentic AI</span>
+              <span class="project-year">2026</span>
+            </div>
+            <h3 class="project-title">AgroSmart AI</h3>
+            <p class="project-summary">
+              Software-first irrigation optimizer aligned with UN SDGs 2 &amp; 6. Uses a LangGraph stateful agentic engine and Open-Meteo API to compute soil evapotranspiration and watering schedules without farm hardware.
+            </p>
+            <div class="project-tags">
+              <span class="tag-pill">Python</span>
+              <span class="tag-pill">LangChain</span>
+              <span class="tag-pill">LangGraph</span>
+              <span class="tag-pill">Streamlit</span>
+            </div>
+          </article>
+
+          <!-- 3. Drone-Based 3D Mapping & Geospatial AR -->
+          <article
+            class="project-card"
+            data-project-id="drone-3d-mapping"
+            data-category="IoT"
+            data-reveal
+            tabindex="0"
+            role="button"
+            aria-label="Open project details for Drone-Based 3D Mapping and Geospatial AR"
+          >
+            <div class="project-media">
+              <span class="project-media-badge">IoT</span>
+              <img
+                src="assets/projects/drone-3d-mapping.jpg"
+                alt="Drone-Based 3D Mapping and Geospatial AR"
+                loading="lazy"
+                data-fallback
+                data-fallback-label="Drone 3D Mapping"
+                data-fallback-monogram="3D"
+              />
+              <span class="project-media-cta" aria-hidden="true">View details &#8594;</span>
+            </div>
+            <div class="project-meta-row">
+              <span class="project-category">IoT</span>
+              <span class="project-year">2026</span>
+            </div>
+            <h3 class="project-title">Drone-Based 3D Mapping &amp; Geospatial AR</h3>
+            <p class="project-summary">
+              Autonomous GPS drone photogrammetry pipeline recreating real-world locations as interactive 3D models anchored in smartphone AR via ARCore Geospatial API.
+            </p>
+            <div class="project-tags">
+              <span class="tag-pill">Pixhawk</span>
+              <span class="tag-pill">WebODM</span>
+              <span class="tag-pill">FastAPI</span>
+              <span class="tag-pill">ARCore</span>
+            </div>
+          </article>
+
+          <!-- 4. Solar-Powered Autonomous Robotic Car -->
+          <article
+            class="project-card"
+            data-project-id="solar-robotic-car"
+            data-category="IoT"
+            data-reveal
+            data-reveal-delay="80"
+            tabindex="0"
+            role="button"
+            aria-label="Open project details for Solar-Powered Autonomous Robotic Car"
+          >
+            <div class="project-media">
+              <span class="project-media-badge">IoT</span>
+              <img
+                src="assets/projects/solar-robotic-car.jpg"
+                alt="Solar-Powered Autonomous Robotic Car"
+                loading="lazy"
+                data-fallback
+                data-fallback-label="Solar Robotic Car"
+                data-fallback-monogram="SR"
+              />
+              <span class="project-media-cta" aria-hidden="true">View details &#8594;</span>
+            </div>
+            <div class="project-meta-row">
+              <span class="project-category">IoT</span>
+              <span class="project-year">2026</span>
+            </div>
+            <h3 class="project-title">Solar-Powered Autonomous Robotic Car</h3>
+            <p class="project-summary">
+              Solar-hybrid 4WD call-and-navigate rover on Arduino UNO Q using dual 180° servo-mounted ultrasonic sensors for 360° obstacle avoidance and shortest-path navigation.
+            </p>
+            <div class="project-tags">
+              <span class="tag-pill">Arduino UNO Q</span>
+              <span class="tag-pill">C/C++</span>
+              <span class="tag-pill">Ultrasonic Sensors</span>
+              <span class="tag-pill">Solar</span>
+            </div>
+          </article>
+        </div>
+
+        <div class="works-cta-row" data-reveal>
+          <a class="btn-outline" href="work.html">
+            View all works
+            <span class="btn-arrow" aria-hidden="true">&#8594;</span>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Skills / Toolsets Section -->
+    <section class="section section-bordered" id="skills" aria-labelledby="skills-heading">
+      <div class="container">
+        <div class="section-header" data-reveal>
+          <div>
+            <p class="eyebrow">
+              <span class="eyebrow-dot" aria-hidden="true"></span>
+              Skills &amp; Toolsets
+            </p>
+            <h2 class="section-heading" id="skills-heading">
+              Technical <em>stack.</em>
+            </h2>
+          </div>
+          <p class="section-subcopy">
+            Spanning systems programming, agentic AI workflows, cloud-native development, autonomous hardware, and editorial visual design.
+          </p>
+        </div>
+
+        <!-- 4 Numbered Editorial Columns -->
+        <div class="skills-grid">
+          <div class="skill-column" data-reveal>
+            <span class="skill-index">01 / Languages</span>
+            <h3 class="skill-title">Languages</h3>
+            <ul class="skill-list">
+              <li class="skill-item">Python</li>
+              <li class="skill-item">C</li>
+              <li class="skill-item">C++</li>
+              <li class="skill-item">Java</li>
+              <li class="skill-item">HTML</li>
+              <li class="skill-item">CSS</li>
+              <li class="skill-item">JavaScript</li>
+            </ul>
+          </div>
+
+          <div class="skill-column" data-reveal data-reveal-delay="70">
+            <span class="skill-index">02 / AI, ML &amp; Frameworks</span>
+            <h3 class="skill-title">AI, ML &amp; Frameworks</h3>
+            <ul class="skill-list">
+              <li class="skill-item">LangChain</li>
+              <li class="skill-item">LangGraph</li>
+              <li class="skill-item">OpenCV (YuNet, SFace)</li>
+              <li class="skill-item">Flask</li>
+              <li class="skill-item">Streamlit</li>
+              <li class="skill-item">Google Gemini API</li>
+              <li class="skill-item">ReportLab</li>
+              <li class="skill-item">Next.js</li>
+              <li class="skill-item">FastAPI</li>
+            </ul>
+          </div>
+
+          <div class="skill-column" data-reveal data-reveal-delay="140">
+            <span class="skill-index">03 / Tools, Cloud &amp; Hardware</span>
+            <h3 class="skill-title">Tools, Cloud &amp; Hardware</h3>
+            <ul class="skill-list">
+              <li class="skill-item">Git</li>
+              <li class="skill-item">GitHub</li>
+              <li class="skill-item">Google Cloud Platform</li>
+              <li class="skill-item">Vercel</li>
+              <li class="skill-item">Cursor IDE</li>
+              <li class="skill-item">VS Code</li>
+              <li class="skill-item">n8n</li>
+              <li class="skill-item">Replit</li>
+              <li class="skill-item">Arduino IDE</li>
+              <li class="skill-item">Pixhawk/ArduPilot</li>
+            </ul>
+          </div>
+
+          <div class="skill-column" data-reveal data-reveal-delay="210">
+            <span class="skill-index">04 / Design &amp; Core</span>
+            <h3 class="skill-title">Design &amp; Core</h3>
+            <ul class="skill-list">
+              <li class="skill-item">Adobe Photoshop</li>
+              <li class="skill-item">Adobe Premiere Pro</li>
+              <li class="skill-item">Figma</li>
+              <li class="skill-item">Canva</li>
+              <li class="skill-item">Data Structures &amp; Algorithms</li>
+              <li class="skill-item">Agentic AI Workflows</li>
+              <li class="skill-item">Computer Vision</li>
+              <li class="skill-item">REST APIs</li>
+              <li class="skill-item">Open-Source Development</li>
+            </ul>
+          </div>
+        </div>
+
+        <!-- Skills Logo Grid -->
+        <div class="skills-logo-section" data-reveal data-reveal-delay="120">
+          <div class="skills-logo-header">
+            <span class="eyebrow">Technologies &amp; Tools</span>
+            <span class="meta-label">Languages &#8594; AI/ML &#8594; Cloud &amp; Hardware &#8594; Design</span>
+          </div>
+
+          <div class="skills-logo-grid" role="list" aria-label="Technology logos">
+            <!-- Languages -->
+            <div class="skill-logo-tile" role="listitem">
+              <img src="https://cdn.simpleicons.org/python/e4e4f0" data-fallback-src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/python/python-plain.svg" alt="Python" loading="lazy" width="24" height="24" />
+              <span class="skill-logo-label">Python</span>
+            </div>
+            <div class="skill-logo-tile" role="listitem">
+              <img src="https://cdn.simpleicons.org/c/e4e4f0" data-fallback-src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/c/c-plain.svg" alt="C" loading="lazy" width="24" height="24" />
+              <span class="skill-logo-label">C</span>
+            </div>
+            <div class="skill-logo-tile" role="listitem">
+              <img src="https://cdn.simpleicons.org/cplusplus/e4e4f0" data-fallback-src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/cplusplus/cplusplus-plain.svg" alt="C++" loading="lazy" width="24" height="24" />
+              <span class="skill-logo-label">C++</span>
+            </div>
+            <div class="skill-logo-tile" role="listitem">
+              <img class="is-mono-icon" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/java/java-plain.svg" alt="Java" loading="lazy" width="24" height="24" />
+              <span class="skill-logo-label">Java</span>
+            </div>
+            <div class="skill-logo-tile" role="listitem">
+              <img src="https://cdn.simpleicons.org/html5/e4e4f0" data-fallback-src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/html5/html5-plain.svg" alt="HTML5" loading="lazy" width="24" height="24" />
+              <span class="skill-logo-label">HTML5</span>
+            </div>
+            <div class="skill-logo-tile" role="listitem">
+              <img src="https://cdn.simpleicons.org/css/e4e4f0" data-fallback-src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/css3/css3-plain.svg" alt="CSS3" loading="lazy" width="24" height="24" />
+              <span class="skill-logo-label">CSS3</span>
+            </div>
+            <div class="skill-logo-tile" role="listitem">
+              <img src="https://cdn.simpleicons.org/javascript/e4e4f0" data-fallback-src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/javascript/javascript-plain.svg" alt="JavaScript" loading="lazy" width="24" height="24" />
+              <span class="skill-logo-label">JavaScript</span>
+            </div>
+
+            <!-- AI/ML & Frameworks -->
+            <div class="skill-logo-tile" role="listitem">
+              <img src="https://cdn.simpleicons.org/langchain/e4e4f0" alt="LangChain" loading="lazy" width="24" height="24" />
+              <span class="skill-logo-label">LangChain</span>
+            </div>
+            <div class="skill-logo-tile" role="listitem">
+              <img src="https://cdn.simpleicons.org/opencv/e4e4f0" data-fallback-src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/opencv/opencv-plain.svg" alt="OpenCV" loading="lazy" width="24" height="24" />
+              <span class="skill-logo-label">OpenCV</span>
+            </div>
+            <div class="skill-logo-tile" role="listitem">
+              <img src="https://cdn.simpleicons.org/flask/e4e4f0" data-fallback-src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/flask/flask-original.svg" alt="Flask" loading="lazy" width="24" height="24" />
+              <span class="skill-logo-label">Flask</span>
+            </div>
+            <div class="skill-logo-tile" role="listitem">
+              <img src="https://cdn.simpleicons.org/streamlit/e4e4f0" data-fallback-src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/streamlit/streamlit-plain.svg" alt="Streamlit" loading="lazy" width="24" height="24" />
+              <span class="skill-logo-label">Streamlit</span>
+            </div>
+            <div class="skill-logo-tile" role="listitem">
+              <img src="https://cdn.simpleicons.org/googlegemini/e4e4f0" alt="Google Gemini" loading="lazy" width="24" height="24" />
+              <span class="skill-logo-label">Google Gemini</span>
+            </div>
+            <div class="skill-logo-tile" role="listitem">
+              <img src="https://cdn.simpleicons.org/nextdotjs/e4e4f0" data-fallback-src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/nextjs/nextjs-plain.svg" alt="Next.js" loading="lazy" width="24" height="24" />
+              <span class="skill-logo-label">Next.js</span>
+            </div>
+            <div class="skill-logo-tile" role="listitem">
+              <img src="https://cdn.simpleicons.org/fastapi/e4e4f0" data-fallback-src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/fastapi/fastapi-plain.svg" alt="FastAPI" loading="lazy" width="24" height="24" />
+              <span class="skill-logo-label">FastAPI</span>
+            </div>
+
+            <!-- Tools, Cloud & Hardware -->
+            <div class="skill-logo-tile" role="listitem">
+              <img src="https://cdn.simpleicons.org/git/e4e4f0" data-fallback-src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/git/git-plain.svg" alt="Git" loading="lazy" width="24" height="24" />
+              <span class="skill-logo-label">Git</span>
+            </div>
+            <div class="skill-logo-tile" role="listitem">
+              <img src="https://cdn.simpleicons.org/github/e4e4f0" data-fallback-src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/github/github-original.svg" alt="GitHub" loading="lazy" width="24" height="24" />
+              <span class="skill-logo-label">GitHub</span>
+            </div>
+            <div class="skill-logo-tile" role="listitem">
+              <img src="https://cdn.simpleicons.org/googlecloud/e4e4f0" data-fallback-src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/googlecloud/googlecloud-plain.svg" alt="Google Cloud" loading="lazy" width="24" height="24" />
+              <span class="skill-logo-label">Google Cloud</span>
+            </div>
+            <div class="skill-logo-tile" role="listitem">
+              <img src="https://cdn.simpleicons.org/vercel/e4e4f0" data-fallback-src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/vercel/vercel-original.svg" alt="Vercel" loading="lazy" width="24" height="24" />
+              <span class="skill-logo-label">Vercel</span>
+            </div>
+            <div class="skill-logo-tile" role="listitem">
+              <img class="is-mono-icon" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/vscode/vscode-plain.svg" alt="VS Code" loading="lazy" width="24" height="24" />
+              <span class="skill-logo-label">VS Code</span>
+            </div>
+            <div class="skill-logo-tile" role="listitem">
+              <img src="https://cdn.simpleicons.org/n8n/e4e4f0" alt="n8n" loading="lazy" width="24" height="24" />
+              <span class="skill-logo-label">n8n</span>
+            </div>
+            <div class="skill-logo-tile" role="listitem">
+              <img src="https://cdn.simpleicons.org/replit/e4e4f0" data-fallback-src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/replit/replit-plain.svg" alt="Replit" loading="lazy" width="24" height="24" />
+              <span class="skill-logo-label">Replit</span>
+            </div>
+            <div class="skill-logo-tile" role="listitem">
+              <img src="https://cdn.simpleicons.org/arduino/e4e4f0" data-fallback-src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/arduino/arduino-plain.svg" alt="Arduino" loading="lazy" width="24" height="24" />
+              <span class="skill-logo-label">Arduino</span>
+            </div>
+
+            <!-- Design -->
+            <div class="skill-logo-tile" role="listitem">
+              <img class="is-mono-icon" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/photoshop/photoshop-plain.svg" alt="Adobe Photoshop" loading="lazy" width="24" height="24" />
+              <span class="skill-logo-label">Adobe Photoshop</span>
+            </div>
+            <div class="skill-logo-tile" role="listitem">
+              <img class="is-mono-icon" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/premierepro/premierepro-plain.svg" alt="Adobe Premiere Pro" loading="lazy" width="24" height="24" />
+              <span class="skill-logo-label">Adobe Premiere Pro</span>
+            </div>
+            <div class="skill-logo-tile" role="listitem">
+              <img src="https://cdn.simpleicons.org/figma/e4e4f0" data-fallback-src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/figma/figma-plain.svg" alt="Figma" loading="lazy" width="24" height="24" />
+              <span class="skill-logo-label">Figma</span>
+            </div>
+            <div class="skill-logo-tile" role="listitem">
+              <img class="is-mono-icon" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/canva/canva-original.svg" alt="Canva" loading="lazy" width="24" height="24" />
+              <span class="skill-logo-label">Canva</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Achievements Section -->
+    <section class="section section-bordered" id="achievements" aria-labelledby="achievements-heading">
+      <div class="container">
+        <div class="section-header" data-reveal>
+          <div>
+            <p class="eyebrow">
+              <span class="eyebrow-dot" aria-hidden="true"></span>
+              Recognition &amp; Honors
+            </p>
+            <h2 class="section-heading" id="achievements-heading">
+              Selected <em>achievements.</em>
+            </h2>
+          </div>
+          <p class="section-subcopy">
+            Competitions, hackathons, and academic honors spanning software engineering, science, mathematics, and debate.
+          </p>
+        </div>
+
+        <ol class="achievements-list">
+          <li class="achievement-row" data-reveal>
+            <span class="achievement-badge">6th Place · 163 Teams</span>
+            <div class="achievement-content">
+              <h3 class="achievement-title">Journey to Mastery</h3>
+              <p class="achievement-issuer">Dev Community KGEC &mdash; Team Clan Raijin with HeimDall</p>
+            </div>
+            <span class="achievement-year">2026</span>
+          </li>
+
+          <li class="achievement-row" data-reveal data-reveal-delay="50">
+            <span class="achievement-badge">1st Prize</span>
+            <div class="achievement-content">
+              <h3 class="achievement-title">Intra-School Debate Competition</h3>
+              <p class="achievement-issuer">Eastern Coalfields Limited (Vigilance Awareness Week)</p>
+            </div>
+            <span class="achievement-year">Nov 2022</span>
+          </li>
+
+          <li class="achievement-row" data-reveal data-reveal-delay="100">
+            <span class="achievement-badge">3rd Position</span>
+            <div class="achievement-content">
+              <h3 class="achievement-title">Inter-School Word Game Competition</h3>
+              <p class="achievement-issuer">Sahodaya School Complex (WB Chapter)</p>
+            </div>
+            <span class="achievement-year">Oct 2021</span>
+          </li>
+
+          <li class="achievement-row" data-reveal data-reveal-delay="150">
+            <span class="achievement-badge">19th State Rank</span>
+            <div class="achievement-content">
+              <h3 class="achievement-title">International Olympiad of Science</h3>
+              <p class="achievement-issuer">Silverzone Olympiads &mdash; 56th East Zone, 93.07%</p>
+            </div>
+            <span class="achievement-year">Jan 2021</span>
+          </li>
+
+          <li class="achievement-row" data-reveal data-reveal-delay="200">
+            <span class="achievement-badge">2nd District · 1st School</span>
+            <div class="achievement-content">
+              <h3 class="achievement-title">Vidyarthi Vigyan Manthan (VVM)</h3>
+              <p class="achievement-issuer">VIBHA, NCERT &amp; Vigyan Prasar</p>
+            </div>
+            <span class="achievement-year">Nov 2020</span>
+          </li>
+
+          <li class="achievement-row" data-reveal data-reveal-delay="250">
+            <span class="achievement-badge">30th State Rank</span>
+            <div class="achievement-content">
+              <h3 class="achievement-title">NASTA</h3>
+              <p class="achievement-issuer">CSIR-KAMP</p>
+            </div>
+            <span class="achievement-year">Jan 2020</span>
+          </li>
+
+          <li class="achievement-row" data-reveal data-reveal-delay="300">
+            <span class="achievement-badge">Winner</span>
+            <div class="achievement-content">
+              <h3 class="achievement-title">4th BRICSMATH International Mathematics Competition</h3>
+              <p class="achievement-issuer">FICCI &amp; AIM (NITI Aayog)</p>
+            </div>
+            <span class="achievement-year">Jan 2020</span>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- Event Operations Section -->
+    <section class="section section-bordered" id="events" aria-labelledby="events-heading">
+      <div class="container">
+        <div class="section-header" data-reveal>
+          <div>
+            <p class="eyebrow">
+              <span class="eyebrow-dot" aria-hidden="true"></span>
+              Community &amp; Leadership
+            </p>
+            <h2 class="section-heading" id="events-heading">
+              Event <em>operations.</em>
+            </h2>
+          </div>
+          <p class="section-subcopy">
+            End-to-end execution, sponsorships, speaker curation, and community building across campus hackathons and technical seminars. Hover any row on desktop to preview event photography.
+          </p>
+        </div>
+
+        <ul class="events-list">
+          <li
+            class="event-row"
+            data-event-image="assets/events/hacktoberfest.webp"
+            data-event-title="MLH Hacktoberfest @ KGEC"
+            data-reveal
+          >
+            <span class="event-date">Oct 2026</span>
+            <div class="event-main">
+              <h3 class="event-title">MLH Hacktoberfest @ KGEC</h3>
+              <p class="event-desc">
+                Organizer, Sponsorship &amp; Community Management. 415+ registrations, 75/85 selected attendees checked in; executed end-to-end in 2 weeks.
+              </p>
+            </div>
+            <span class="event-arrow" aria-hidden="true">&#8599;</span>
+          </li>
+
+          <li
+            class="event-row"
+            data-event-image="assets/events/binary-zyro.webp"
+            data-event-title="Binary &amp; Zyro Hackathons"
+            data-reveal
+            data-reveal-delay="70"
+          >
+            <span class="event-date">2026–2027</span>
+            <div class="event-main">
+              <h3 class="event-title">Binary &amp; Zyro Hackathons</h3>
+              <p class="event-desc">
+                Organizer &amp; Sponsorship Coordinator for Binary (KGEC&#8217;s flagship software hackathon) and Zyro (West Bengal&#8217;s first hardware-focused hackathon).
+              </p>
+            </div>
+            <span class="event-arrow" aria-hidden="true">&#8599;</span>
+          </li>
+
+          <li
+            class="event-row"
+            data-event-image="assets/events/road-to-oss.webp"
+            data-event-title="Road to Open Source: Just Fork It"
+            data-reveal
+            data-reveal-delay="140"
+          >
+            <span class="event-date">Nov 2026</span>
+            <div class="event-main">
+              <h3 class="event-title">Road to Open Source: Just Fork It</h3>
+              <p class="event-desc">
+                Organizer (GDGoC KGEC x KeyGEnCoders). 80+ participants; featured Ankit Kurmi (SRE @ RedHat).
+              </p>
+            </div>
+            <span class="event-arrow" aria-hidden="true">&#8599;</span>
+          </li>
+
+          <li
+            class="event-row"
+            data-event-image="assets/events/trustless-systems.webp"
+            data-event-title="The Science of Trustless Systems"
+            data-reveal
+            data-reveal-delay="210"
+          >
+            <span class="event-date">Nov 2026</span>
+            <div class="event-main">
+              <h3 class="event-title">The Science of Trustless Systems</h3>
+              <p class="event-desc">
+                Organizer (Dev Community KGEC x Dept. of CSE). 50+ participants; featured Nibir Pal (Principal Engineer, Fairblock Inc).
+              </p>
+            </div>
+            <span class="event-arrow" aria-hidden="true">&#8599;</span>
+          </li>
+        </ul>
+      </div>
+    </section>
+  </main>
+
+  <!-- Giant Footer -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-main" data-reveal>
+        <p class="eyebrow">
+          <span class="eyebrow-dot" aria-hidden="true"></span>
+          Let&#8217;s connect
+        </p>
+
+        <div class="footer-email-row">
+          <button
+            type="button"
+            class="footer-email"
+            data-copy-email="connectsumitsinha@gmail.com"
+            aria-label="Copy email address connectsumitsinha@gmail.com"
+          >
+            connectsumitsinha@gmail.com
+          </button>
+
+          <div class="footer-email-actions">
+            <span class="footer-copy-hint">Click email to copy</span>
+            <a class="footer-mailto" href="mailto:connectsumitsinha@gmail.com">
+              Open in mail app &#8599;
+            </a>
+          </div>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p class="footer-copyright">&copy; 2026 Sumit Sinha</p>
+        <nav class="footer-links" aria-label="Footer links">
+          <a class="footer-link" href="https://www.linkedin.com/in/sinha-sumit" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+          <a class="footer-link" href="https://x.com/sinha_sumit" target="_blank" rel="noopener noreferrer">X (Twitter)</a>
+          <a class="footer-link" href="https://github.com/Sumit10Sinha" target="_blank" rel="noopener noreferrer">GitHub</a>
+          <a class="footer-link" href="#" aria-label="Resume (add PDF link)">Resume</a>
+        </nav>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+  <script src="js/bubble-cursor.js"></script>
+</body>
+</html>

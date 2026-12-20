@@ -1,0 +1,383 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Works — Sumit Sinha</title>
+  <meta name="description" content="Selected engineering projects, agentic AI workflows, IoT hardware systems, and editorial graphic design collections by Sumit Sinha." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+  <!-- Sticky Navigation -->
+  <header class="navbar">
+    <div class="nav-inner">
+      <div class="nav-left">
+        <a class="nav-brand" href="index.html">Sumit Sinha</a>
+        <nav class="nav-links" aria-label="Primary navigation">
+          <a class="nav-link" href="index.html#skills">Skills</a>
+          <a class="nav-link is-active" href="work.html" aria-current="page">Works</a>
+          <a class="nav-link" href="index.html#achievements">Achievements</a>
+          <a class="nav-link" href="index.html#events">Event Operations</a>
+        </nav>
+      </div>
+
+      <div class="nav-right">
+        <a class="nav-link" href="about.html">About</a>
+        <a class="btn-pill" href="contact.html">Get in touch</a>
+      </div>
+
+      <button type="button" class="nav-toggle" aria-label="Toggle navigation menu" aria-expanded="false">
+        <span class="nav-toggle-line" aria-hidden="true"></span>
+        <span class="nav-toggle-line" aria-hidden="true"></span>
+      </button>
+    </div>
+  </header>
+
+  <main>
+    <!-- Editorial Page Header -->
+    <section class="page-header container" aria-labelledby="works-page-heading">
+      <p class="eyebrow" data-reveal>
+        <span class="eyebrow-dot" aria-hidden="true"></span>
+        Archive · 07 Projects &amp; Collections
+      </p>
+      <h1 class="page-title" id="works-page-heading" data-reveal data-reveal-delay="60">
+        Selected <em>works.</em>
+      </h1>
+      <p class="page-lead" data-reveal data-reveal-delay="120">
+        Full-stack software, agentic AI workflows, autonomous IoT hardware, and editorial graphic design collections. Filter by discipline or click any card to inspect architecture, tech stack, and visual galleries.
+      </p>
+    </section>
+
+    <!-- Filter Bar & Staggered 2-Column Project Grid -->
+    <section class="container" style="padding-bottom: var(--section-space);" aria-label="Project archive">
+      <div class="filter-bar" role="group" aria-label="Filter projects by category" data-reveal data-reveal-delay="150">
+        <button type="button" class="filter-pill is-active" data-filter="All" aria-pressed="true">All</button>
+        <button type="button" class="filter-pill" data-filter="Agentic AI" aria-pressed="false">Agentic AI</button>
+        <button type="button" class="filter-pill" data-filter="AI/ML" aria-pressed="false">AI/ML</button>
+        <button type="button" class="filter-pill" data-filter="IoT" aria-pressed="false">IoT</button>
+        <button type="button" class="filter-pill" data-filter="Graphics Design" aria-pressed="false">Graphics Design</button>
+      </div>
+
+      <div class="works-grid">
+        <!-- 1. HeimDall -->
+        <article
+          class="project-card"
+          data-project-id="heimdall"
+          data-category="AI/ML"
+          data-reveal
+          tabindex="0"
+          role="button"
+          aria-label="Open project details for HeimDall"
+        >
+          <div class="project-media">
+            <span class="project-media-badge">AI/ML</span>
+            <img
+              src="assets/projects/heimdall.jpg"
+              alt="HeimDall — AI contract intelligence platform"
+              loading="lazy"
+              data-fallback
+              data-fallback-label="HeimDall"
+              data-fallback-monogram="HD"
+            />
+            <span class="project-media-cta" aria-hidden="true">View details &#8594;</span>
+          </div>
+          <div class="project-meta-row">
+            <span class="project-category">AI/ML</span>
+            <span class="project-year">2026</span>
+          </div>
+          <h2 class="project-title">HeimDall</h2>
+          <p class="project-summary">
+            Unified company management &amp; AI contract intelligence platform with 4 server-enforced role-based dashboards (Employee, Manager, HR, Executive). Extracts contract obligations and deadlines via Gemini API and automates task creation.
+          </p>
+          <div class="project-tags">
+            <span class="tag-pill">Next.js 15</span>
+            <span class="tag-pill">React 19</span>
+            <span class="tag-pill">Neon PostgreSQL</span>
+            <span class="tag-pill">Prisma 6</span>
+            <span class="tag-pill">Gemini API</span>
+          </div>
+        </article>
+
+        <!-- 2. AgroSmart AI -->
+        <article
+          class="project-card"
+          data-project-id="agrosmart-ai"
+          data-category="Agentic AI"
+          data-reveal
+          data-reveal-delay="80"
+          tabindex="0"
+          role="button"
+          aria-label="Open project details for AgroSmart AI"
+        >
+          <div class="project-media">
+            <span class="project-media-badge">Agentic AI</span>
+            <img
+              src="assets/projects/agrosmart-ai.jpg"
+              alt="AgroSmart AI — stateful irrigation optimizer"
+              loading="lazy"
+              data-fallback
+              data-fallback-label="AgroSmart AI"
+              data-fallback-monogram="AS"
+            />
+            <span class="project-media-cta" aria-hidden="true">View details &#8594;</span>
+          </div>
+          <div class="project-meta-row">
+            <span class="project-category">Agentic AI</span>
+            <span class="project-year">2026</span>
+          </div>
+          <h2 class="project-title">AgroSmart AI</h2>
+          <p class="project-summary">
+            Software-first irrigation optimizer aligned with UN SDGs 2 &amp; 6. Uses a LangGraph stateful agentic engine + Open-Meteo API to compute soil evapotranspiration and dynamic watering schedules without farm hardware.
+          </p>
+          <div class="project-tags">
+            <span class="tag-pill">Python</span>
+            <span class="tag-pill">LangChain</span>
+            <span class="tag-pill">LangGraph</span>
+            <span class="tag-pill">Open-Meteo API</span>
+            <span class="tag-pill">Streamlit</span>
+          </div>
+        </article>
+
+        <!-- 3. Drone-Based 3D Mapping & Geospatial AR -->
+        <article
+          class="project-card"
+          data-project-id="drone-3d-mapping"
+          data-category="IoT"
+          data-reveal
+          tabindex="0"
+          role="button"
+          aria-label="Open project details for Drone-Based 3D Mapping and Geospatial AR"
+        >
+          <div class="project-media">
+            <span class="project-media-badge">IoT</span>
+            <img
+              src="assets/projects/drone-3d-mapping.jpg"
+              alt="Drone-Based 3D Mapping and Geospatial AR"
+              loading="lazy"
+              data-fallback
+              data-fallback-label="Drone 3D Mapping"
+              data-fallback-monogram="3D"
+            />
+            <span class="project-media-cta" aria-hidden="true">View details &#8594;</span>
+          </div>
+          <div class="project-meta-row">
+            <span class="project-category">IoT</span>
+            <span class="project-year">2026</span>
+          </div>
+          <h2 class="project-title">Drone-Based 3D Mapping &amp; Geospatial AR</h2>
+          <p class="project-summary">
+            Autonomous GPS drone photogrammetry pipeline recreating real-world locations (e.g., KGEC campus) as interactive 3D models anchored in smartphone AR.
+          </p>
+          <div class="project-tags">
+            <span class="tag-pill">Pixhawk</span>
+            <span class="tag-pill">ArduPilot</span>
+            <span class="tag-pill">WebODM</span>
+            <span class="tag-pill">FastAPI</span>
+            <span class="tag-pill">ARCore</span>
+          </div>
+        </article>
+
+        <!-- 4. Solar-Powered Autonomous Robotic Car -->
+        <article
+          class="project-card"
+          data-project-id="solar-robotic-car"
+          data-category="IoT"
+          data-reveal
+          data-reveal-delay="80"
+          tabindex="0"
+          role="button"
+          aria-label="Open project details for Solar-Powered Autonomous Robotic Car"
+        >
+          <div class="project-media">
+            <span class="project-media-badge">IoT</span>
+            <img
+              src="assets/projects/solar-robotic-car.jpg"
+              alt="Solar-Powered Autonomous Robotic Car"
+              loading="lazy"
+              data-fallback
+              data-fallback-label="Solar Robotic Car"
+              data-fallback-monogram="SR"
+            />
+            <span class="project-media-cta" aria-hidden="true">View details &#8594;</span>
+          </div>
+          <div class="project-meta-row">
+            <span class="project-category">IoT</span>
+            <span class="project-year">2026</span>
+          </div>
+          <h2 class="project-title">Solar-Powered Autonomous Robotic Car</h2>
+          <p class="project-summary">
+            Solar-hybrid 4WD call-and-navigate rover on Arduino UNO Q (dual-brain Qualcomm Dragonwing + STM32). Uses dual 180° servo-mounted ultrasonic sensors for 360° obstacle avoidance and shortest-path navigation to a remote call button.
+          </p>
+          <div class="project-tags">
+            <span class="tag-pill">Arduino UNO Q</span>
+            <span class="tag-pill">C/C++</span>
+            <span class="tag-pill">Ultrasonic Sensors</span>
+            <span class="tag-pill">Servo Motors</span>
+          </div>
+        </article>
+
+        <!-- 5. Campus Event Branding & Posters -->
+        <article
+          class="project-card"
+          data-project-id="campus-posters"
+          data-category="Graphics Design"
+          data-gallery-folder="assets/design/posters/"
+          data-reveal
+          tabindex="0"
+          role="button"
+          aria-label="Open gallery modal for Campus Event Branding and Posters"
+        >
+          <div class="project-media">
+            <span class="project-media-badge">Graphics Design</span>
+            <img
+              src="assets/projects/campus-posters.jpg"
+              alt="Campus Event Branding and Posters collection"
+              loading="lazy"
+              data-fallback
+              data-fallback-label="Event Posters Gallery"
+              data-fallback-monogram="CP"
+            />
+            <span class="project-media-cta" aria-hidden="true">View gallery &#8594;</span>
+          </div>
+          <div class="project-meta-row">
+            <span class="project-category">Graphics Design</span>
+            <span class="project-year">2026</span>
+          </div>
+          <h2 class="project-title">Campus Event Branding &amp; Posters</h2>
+          <p class="project-summary">
+            Collection of event posters, banners, and promotional graphics for KGEC tech events and seminars. Open to explore the masonry gallery with click-to-zoom lightbox.
+          </p>
+          <div class="project-tags">
+            <span class="tag-pill">Adobe Photoshop</span>
+            <span class="tag-pill">Figma</span>
+            <span class="tag-pill">Gallery</span>
+          </div>
+        </article>
+
+        <!-- 6. KGEC Training & Placement Brochure 2026–27 -->
+        <article
+          class="project-card"
+          data-project-id="tnp-brochure"
+          data-category="Graphics Design"
+          data-gallery-folder="assets/design/tnp-brochure/"
+          data-reveal
+          data-reveal-delay="80"
+          tabindex="0"
+          role="button"
+          aria-label="Open gallery modal for KGEC Training and Placement Brochure 2026-27"
+        >
+          <div class="project-media">
+            <span class="project-media-badge">Graphics Design</span>
+            <img
+              src="assets/projects/tnp-brochure.jpg"
+              alt="KGEC Training and Placement Brochure 2026-27"
+              loading="lazy"
+              data-fallback
+              data-fallback-label="T&amp;P Brochure Gallery"
+              data-fallback-monogram="TP"
+            />
+            <span class="project-media-cta" aria-hidden="true">View gallery &#8594;</span>
+          </div>
+          <div class="project-meta-row">
+            <span class="project-category">Graphics Design</span>
+            <span class="project-year">2026–27</span>
+          </div>
+          <h2 class="project-title">KGEC Training &amp; Placement Brochure 2026–27</h2>
+          <p class="project-summary">
+            Official editorial placement brochure designed for KGEC&#8217;s Training &amp; Placement Cell. Open to browse spreads in the masonry gallery with full-screen zoom.
+          </p>
+          <div class="project-tags">
+            <span class="tag-pill">Figma</span>
+            <span class="tag-pill">Adobe Photoshop</span>
+            <span class="tag-pill">Editorial Layout</span>
+          </div>
+        </article>
+
+        <!-- 7. Binary 2027 & Zyro 2027 Sponsorship Brochures -->
+        <article
+          class="project-card"
+          data-project-id="hackathon-brochures"
+          data-category="Graphics Design"
+          data-gallery-folder="assets/design/hackathons/"
+          data-reveal
+          tabindex="0"
+          role="button"
+          aria-label="Open gallery modal for Binary 2027 and Zyro 2027 Sponsorship Brochures"
+        >
+          <div class="project-media">
+            <span class="project-media-badge">Graphics Design</span>
+            <img
+              src="assets/projects/hackathon-brochures.jpg"
+              alt="Binary 2027 and Zyro 2027 Sponsorship Brochures"
+              loading="lazy"
+              data-fallback
+              data-fallback-label="Binary &amp; Zyro Gallery"
+              data-fallback-monogram="BZ"
+            />
+            <span class="project-media-cta" aria-hidden="true">View gallery &#8594;</span>
+          </div>
+          <div class="project-meta-row">
+            <span class="project-category">Graphics Design</span>
+            <span class="project-year">2026–27</span>
+          </div>
+          <h2 class="project-title">Binary 2027 &amp; Zyro 2027 Sponsorship Brochures</h2>
+          <p class="project-summary">
+            Led design teams to craft sponsorship decks and brochures for KGEC&#8217;s flagship software and hardware hackathons. Open to view pages in the masonry gallery and lightbox.
+          </p>
+          <div class="project-tags">
+            <span class="tag-pill">Figma</span>
+            <span class="tag-pill">Adobe Photoshop</span>
+            <span class="tag-pill">Art Direction</span>
+          </div>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <!-- Giant Footer -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-main" data-reveal>
+        <p class="eyebrow">
+          <span class="eyebrow-dot" aria-hidden="true"></span>
+          Let&#8217;s connect
+        </p>
+
+        <div class="footer-email-row">
+          <button
+            type="button"
+            class="footer-email"
+            data-copy-email="connectsumitsinha@gmail.com"
+            aria-label="Copy email address connectsumitsinha@gmail.com"
+          >
+            connectsumitsinha@gmail.com
+          </button>
+
+          <div class="footer-email-actions">
+            <span class="footer-copy-hint">Click email to copy</span>
+            <a class="footer-mailto" href="mailto:connectsumitsinha@gmail.com">
+              Open in mail app &#8599;
+            </a>
+          </div>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p class="footer-copyright">&copy; 2026 Sumit Sinha</p>
+        <nav class="footer-links" aria-label="Footer links">
+          <a class="footer-link" href="https://www.linkedin.com/in/sinha-sumit" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+          <a class="footer-link" href="https://x.com/sinha_sumit" target="_blank" rel="noopener noreferrer">X (Twitter)</a>
+          <a class="footer-link" href="https://github.com/Sumit10Sinha" target="_blank" rel="noopener noreferrer">GitHub</a>
+          <a class="footer-link" href="#" aria-label="Resume (add PDF link)">Resume</a>
+        </nav>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+  <script src="js/bubble-cursor.js"></script>
+</body>
+</html>
