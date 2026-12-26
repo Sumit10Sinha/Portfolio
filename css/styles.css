@@ -700,18 +700,18 @@ ol {
 6. Hero Section (Home — Compact Above-the-Fold Reference Layout)
    -------------------------------------------------------------------------- */
 .hero {
-  height: calc(100vh - var(--nav-height));
-  min-height: 520px;
-  padding-top: clamp(0.75rem, 2vh, 1.75rem);
-  padding-bottom: clamp(1rem, 2.5vh, 2rem);
+  height: auto;
+  min-height: 0;
+  padding-top: clamp(1rem, 2.5vh, 2rem);
+  padding-bottom: clamp(2rem, 4vh, 3rem);
   display: flex;
   flex-direction: column;
-  justify-content: space-between;
-  gap: 1rem;
+  justify-content: flex-start;
+  gap: clamp(2rem, 5vh, 3.5rem);
 }
 
 .hero-headline-wrap {
-  max-width: 1180px;
+  max-width: 1100px;
 }
 
 .hero-eyebrow {
@@ -721,8 +721,8 @@ ol {
 .hero-title {
   font-family: var(--font-serif);
   font-weight: 400;
-  font-size: clamp(2rem, min(4.5vw, 7vh), 4.35rem);
-  line-height: 1.03;
+  font-size: clamp(2.4rem, min(5.2vw, 8vh), 4.9rem);
+  line-height: 1.04;
   letter-spacing: -0.025em;
   color: var(--text-primary);
 }
@@ -774,9 +774,9 @@ ol {
 
 .hero-portrait {
   position: relative;
-  aspect-ratio: 16 / 9;
-  max-height: 29vh;
-  max-width: 480px;
+  aspect-ratio: 16 / 10;
+  max-height: 36vh;
+  max-width: 500px;
   width: 100%;
   justify-self: end;
   border-radius: var(--radius-sm);
