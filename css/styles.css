@@ -7,7 +7,7 @@
 @import url('https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap');
 
 /* --------------------------------------------------------------------------
-   1. Design Tokens
+1. Design Tokens
    -------------------------------------------------------------------------- */
 :root {
   /* Core Surfaces */
@@ -42,9 +42,9 @@
   --font-sans: 'Plus Jakarta Sans', 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
 
   /* Layout & Spacing */
-  --container-max: 1240px;
-  --nav-height: 76px;
-  --gutter: clamp(1.25rem, 4vw, 3.25rem);
+  --container-max: 100%;
+  --nav-height: 68px;
+  --gutter: 1.25rem;
   --section-space: clamp(4.5rem, 9vw, 8.5rem);
   --radius-sm: 8px;
   --radius-md: 14px;
@@ -71,7 +71,7 @@
 }
 
 /* --------------------------------------------------------------------------
-   2. Reset & Base
+2. Reset & Base
    -------------------------------------------------------------------------- */
 *,
 *::before,
@@ -255,7 +255,7 @@ ol {
 }
 
 /* --------------------------------------------------------------------------
-   3. Typography & Utility Classes
+3. Typography & Utility Classes
    -------------------------------------------------------------------------- */
 .container {
   width: 100%;
@@ -352,7 +352,7 @@ ol {
 }
 
 /* --------------------------------------------------------------------------
-   4. Buttons & Pills
+4. Buttons & Pills
    -------------------------------------------------------------------------- */
 .btn-pill {
   display: inline-flex;
@@ -448,7 +448,7 @@ ol {
 }
 
 /* --------------------------------------------------------------------------
-   5. Sticky Navbar & Mobile Drawer
+5. Sticky Navbar & Mobile Drawer
    -------------------------------------------------------------------------- */
 .navbar {
   position: sticky;
@@ -697,20 +697,21 @@ ol {
 }
 
 /* --------------------------------------------------------------------------
-   6. Hero Section (Home)
+6. Hero Section (Home — Compact Above-the-Fold Reference Layout)
    -------------------------------------------------------------------------- */
 .hero {
-  padding-top: clamp(2.5rem, 6vw, 4.75rem);
-  padding-bottom: clamp(3.5rem, 7vw, 6rem);
-  min-height: calc(100vh - var(--nav-height));
+  height: calc(100vh - var(--nav-height));
+  min-height: 520px;
+  padding-top: clamp(0.75rem, 2vh, 1.75rem);
+  padding-bottom: clamp(1rem, 2.5vh, 2rem);
   display: flex;
   flex-direction: column;
   justify-content: space-between;
-  gap: clamp(2.75rem, 5vw, 4.5rem);
+  gap: 1rem;
 }
 
 .hero-headline-wrap {
-  max-width: 1080px;
+  max-width: 1180px;
 }
 
 .hero-eyebrow {
@@ -720,7 +721,7 @@ ol {
 .hero-title {
   font-family: var(--font-serif);
   font-weight: 400;
-  font-size: clamp(2.65rem, 6.2vw, 5.25rem);
+  font-size: clamp(2rem, min(4.5vw, 7vh), 4.35rem);
   line-height: 1.03;
   letter-spacing: -0.025em;
   color: var(--text-primary);
@@ -728,23 +729,23 @@ ol {
 
 .hero-bottom {
   display: grid;
-  grid-template-columns: minmax(0, 1.15fr) minmax(260px, 0.72fr);
+  grid-template-columns: 1fr minmax(280px, 40%);
   align-items: end;
-  gap: clamp(2rem, 5vw, 4.5rem);
-  padding-top: 2rem;
-  border-top: 1px solid var(--border);
+  gap: 1.5rem 2.5rem;
+  padding-top: 0;
+  border-top: none;
 }
 
 .meta-grid {
   display: grid;
-  grid-template-columns: repeat(2, minmax(0, 1fr));
-  gap: 2rem 2.5rem;
+  grid-template-columns: repeat(2, minmax(0, max-content));
+  gap: 1rem 3rem;
 }
 
 .meta-item {
   display: flex;
   flex-direction: column;
-  gap: 0.5rem;
+  gap: 0.3rem;
 }
 
 .meta-label {
@@ -752,13 +753,13 @@ ol {
 }
 
 .meta-value {
-  font-size: 0.96rem;
+  font-size: 0.92rem;
   font-weight: 400;
-  line-height: 1.5;
+  line-height: 1.45;
   color: var(--text-primary);
   display: inline-flex;
   align-items: center;
-  gap: 0.55rem;
+  gap: 0.5rem;
 }
 
 .status-dot {
@@ -768,36 +769,17 @@ ol {
   flex-shrink: 0;
   border-radius: 50%;
   background: var(--status-green);
-  box-shadow: 0 0 12px rgba(74, 222, 128, 0.65);
-}
-
-.status-dot::after {
-  content: '';
-  position: absolute;
-  inset: -4px;
-  border-radius: 50%;
-  border: 1px solid rgba(74, 222, 128, 0.5);
-  animation: statusPulse 2.2s ease-out infinite;
-}
-
-@keyframes statusPulse {
-  0% {
-    opacity: 0.9;
-    transform: scale(0.75);
-  }
-  100% {
-    opacity: 0;
-    transform: scale(1.6);
-  }
+  box-shadow: 0 0 10px rgba(74, 222, 128, 0.55);
 }
 
 .hero-portrait {
   position: relative;
-  aspect-ratio: 4 / 5;
-  max-width: 390px;
+  aspect-ratio: 16 / 9;
+  max-height: 29vh;
+  max-width: 480px;
   width: 100%;
   justify-self: end;
-  border-radius: var(--radius-lg);
+  border-radius: var(--radius-sm);
   overflow: hidden;
   border: 1px solid var(--border);
   background:
@@ -830,7 +812,11 @@ ol {
 
 @media (max-width: 900px) {
   .hero {
+    height: auto;
     min-height: auto;
+    gap: 2.25rem;
+    padding-top: 2rem;
+    padding-bottom: 3rem;
   }
 
   .hero-bottom {
@@ -838,21 +824,28 @@ ol {
     align-items: start;
   }
 
+  .meta-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 1.25rem 1.5rem;
+  }
+
   .hero-portrait {
     justify-self: start;
-    max-width: 340px;
+    max-width: 100%;
+    max-height: none;
+    aspect-ratio: 16 / 10;
   }
 }
 
 @media (max-width: 560px) {
   .meta-grid {
     grid-template-columns: 1fr;
-    gap: 1.35rem;
+    gap: 1.25rem;
   }
 }
 
 /* --------------------------------------------------------------------------
-   7. Media Fallback Placeholders
+7. Media Fallback Placeholders
    -------------------------------------------------------------------------- */
 .media-fallback {
   position: absolute;
@@ -892,7 +885,7 @@ ol {
 }
 
 /* --------------------------------------------------------------------------
-   8. Works Page Header, Filter Pills & Staggered 2-Column Project Grid
+8. Works Page Header, Filter Pills & Staggered 2-Column Project Grid
    -------------------------------------------------------------------------- */
 .page-header {
   padding-top: clamp(3rem, 7vw, 5.5rem);
@@ -1151,7 +1144,7 @@ ol {
 }
 
 /* --------------------------------------------------------------------------
-   9. Skills Section (Numbered 4-Column Grid + Glassmorphic Logo Grid)
+9. Skills Section (Numbered 4-Column Grid + Glassmorphic Logo Grid)
    -------------------------------------------------------------------------- */
 .skills-grid {
   display: grid;
@@ -1321,7 +1314,7 @@ ol {
 }
 
 /* --------------------------------------------------------------------------
-   10. Achievements Section
+10. Achievements Section
    -------------------------------------------------------------------------- */
 .achievements-list {
   display: flex;
@@ -1404,7 +1397,7 @@ ol {
 }
 
 /* --------------------------------------------------------------------------
-   11. Event Operations Section + Hover Preview Card
+11. Event Operations Section + Hover Preview Card
    -------------------------------------------------------------------------- */
 .events-list {
   display: flex;
@@ -1537,7 +1530,7 @@ ol {
 }
 
 /* --------------------------------------------------------------------------
-   12. About Page
+12. About Page
    -------------------------------------------------------------------------- */
 .about-bio {
   max-width: 68ch;
@@ -1683,7 +1676,7 @@ ol {
 }
 
 /* --------------------------------------------------------------------------
-   13. Contact Page
+13. Contact Page
    -------------------------------------------------------------------------- */
 .contact-grid {
   display: grid;
@@ -1898,7 +1891,7 @@ ol {
 }
 
 /* --------------------------------------------------------------------------
-   14. Giant Clickable Email Footer
+14. Giant Clickable Email Footer
    -------------------------------------------------------------------------- */
 .site-footer {
   border-top: 1px solid var(--border);
@@ -2018,7 +2011,7 @@ ol {
 }
 
 /* --------------------------------------------------------------------------
-   15. Scroll Reveal Animations
+15. Scroll Reveal Animations
    -------------------------------------------------------------------------- */
 [data-reveal] {
   opacity: 0;
@@ -2034,7 +2027,7 @@ ol {
 }
 
 /* --------------------------------------------------------------------------
-   16. Stepped Page Transition Overlay
+16. Stepped Page Transition Overlay
    -------------------------------------------------------------------------- */
 .page-transition {
   position: fixed;
@@ -2093,7 +2086,7 @@ ol {
 .page-transition-strip:nth-child(5) { transition-delay: 192ms; }
 
 /* --------------------------------------------------------------------------
-   17. Slide-Over Project Detail Modal
+17. Slide-Over Project Detail Modal
    -------------------------------------------------------------------------- */
 .project-modal {
   position: fixed;
@@ -2376,7 +2369,7 @@ ol {
 }
 
 /* --------------------------------------------------------------------------
-   18. Full-Screen Image Lightbox
+18. Full-Screen Image Lightbox
    -------------------------------------------------------------------------- */
 .lightbox {
   position: fixed;
@@ -2500,7 +2493,7 @@ ol {
 }
 
 /* --------------------------------------------------------------------------
-   19. Toast Notification (Copy Email & Feedback)
+19. Toast Notification (Copy Email & Feedback)
    -------------------------------------------------------------------------- */
 .toast {
   position: fixed;
@@ -2540,7 +2533,7 @@ ol {
 }
 
 /* --------------------------------------------------------------------------
-   20. Reduced Motion Accessibility
+20. Reduced Motion Accessibility
    -------------------------------------------------------------------------- */
 @media (prefers-reduced-motion: reduce) {
   html {
@@ -2548,8 +2541,7 @@ ol {
   }
 
   body::before,
-  .star-dot,
-  .status-dot::after {
+  .star-dot {
     animation: none !important;
   }
 
