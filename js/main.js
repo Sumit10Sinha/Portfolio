@@ -1418,7 +1418,7 @@
         const result = await response.json();
         if (response.ok && result.success) {
           form.reset();
-          setStatus('Message sent successfully. I will get back to you soon.', 'is-success');
+          setStatus('Message sent successfully. Will get back to you soon.', 'is-success');
           showToast('Message sent successfully');
         } else {
           setStatus(result.message || 'Something went wrong. Please try again.', 'is-error');
